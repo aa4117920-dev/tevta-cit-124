@@ -1,0 +1,299 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	background-color: darkgreen;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+#main-heading {
+	font-family: sans-serif;
+	font-size: 35px;
+	text-align: center;
+	margin-top: 10px;
+	color: #fff;
+}
+
+.main_panel {
+	padding: 15px;
+	border-radius: 20px;
+	height: auto;
+	width: 90%;
+	background-color: green;
+	box-shadow: 0px 0px 1px #222;
+	margin-top: 25px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+}
+
+nav {
+	width: 95%;
+	background-color: lightgreen;
+	padding: 12px;
+	border-radius: 10px;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+
+.nav-btn {
+	background-color: yellow;
+	padding: 8px 14px;
+	border-radius: 5px;
+	border: 1px solid #000;
+	transition: 0.2s ease-in-out;
+	font-size: 0.8rem;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+.nav-btn:focus {
+	transform: scale(0.9);
+	opacity: 80%;
+}
+
+.main_controls {
+	padding: 15px;
+	width: 95%;
+	height: auto;
+	background: linear-gradient(-20deg, #f9f983, lightgreen 80%);
+	border-radius: 10px;
+	display: flex;
+	justify-content: safe center;
+	align-items: safe center;
+	flex-direction: column;
+	gap: 12px;
+	scroll-behavior: smooth;
+	overflow: auto;
+}
+
+/* Prompting section */
+.video_frame {
+	width: 60%;
+	aspect-ratio: 16 / 9;
+	position: relative;
+	right: 20%;
+	margin-bottom: 50px;
+}
+
+iframe {
+	width: 100%;
+	height: 100%;
+	border-radius: 10px;
+	overflow: hidden;
+	border: none;
+	background: #333 url('https://img.magnific.com/free-photo/closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower_181624-7640.jpg?semt=ais_hybrid&w=740&q=80');
+}
+
+.entery {
+	padding: 10px;
+	height: auto;
+	width: 95%;
+	background: linear-gradient(to left, #12820f, #268f08);
+	border-radius: 10px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+	cursor: pointer;
+}
+
+input {
+	width: 60%;
+	height: 32px;
+	border-radius: 10px;
+	padding: 8px 10px;
+	border: 1px solid transparent;
+	background-color: #efd;
+	color: green;
+	font-family: sans-serif;
+	font-size: 13px;
+	letter-spacing: 0.6px;
+	transition: 0.2s ease-in-out;
+}
+
+input::selection {
+	background-color: green;
+	color: yellow;
+}
+
+input:focus {
+	border: 1px solid #222;
+	outline: none;
+}
+
+label {
+	font-family: sans-serif;
+	font-weight: bold;
+	color: #fff;
+	cursor: pointer;
+}
+
+p {
+	padding: 2px;
+	display: inline-block;
+	font-family: sans-serif;
+	color: yellow;
+	font-weight: bold;
+}
+
+@keyframes rotates {
+	0% {
+		color: yellow;
+		transform: rotate(0deg);
+	}
+	50% {
+		color: orange;
+	}
+	100% {
+		transform: rotate(360deg);
+	}
+}
+
+#process-btn {
+	background-color: darkgreen;
+	border-radius: 5px;
+	padding: 8px 12px;
+	width: 110px;
+	font-family: sans-serif;
+	color: #fff;
+	font-weight: bold;
+	border: none;
+	transition: 0.2s ease-in;
+}
+
+#process-btn:focus {
+	opacity: 90%;
+	transform: scale(0.9);
+	background-color: yellow;
+	outline: 2px solid green;
+	color: green;
+}
+
+#output_prompt {
+	width: 95%;
+	height: 240px;
+	background-color: #333;
+	border-radius: 10px;
+	resize: none;
+	color: lightgreen;
+	border: 1px solid transparent;
+	padding: 8px;
+}
+
+#output_prompt:focus {
+	outline: none;
+	border: 1px solid yellow;
+}
+
+/* Project guide section */
+#details-para-box {
+	width: 100%;
+	text-wrap: wrap;
+	cursor: pointer;
+}
+
+.details-hd {
+	padding: 5px;
+	font-family: sans-serif;
+	font-size: 24px;
+	color: green;
+}
+
+.detials-p {
+	width: 98%;
+	padding: 5px;
+	font-family: sans-serif;
+	font-weight: 200;
+	color: #000;
+	max-height: 200px;
+	overflow-y: auto;
+	font-size: 15px;
+}
+
+.img-box {
+	width: 95%;
+	background-color: darkgreen;
+	padding: 10px;
+	cursor: pointer;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	border-radius: 10px;
+}
+
+.img-tag {
+	width: 180px;
+	height: 180px;
+	background-color: lightgreen;
+	display: flex;
+	border-radius: 10px;
+	overflow: hidden;
+	justify-content: center;
+	align-items: center;
+}
+
+.img-hd {
+	color: yellow;
+	font-family: serif;
+	font-size: 26px;
+}
+
+.img-p {
+	width: 300px;
+	height: 150px;
+	color: #fff;
+	font-weight: 200;
+	font-size: 13px;
+	overflow-wrap: break-word;
+	overflow-y: auto;
+}
+
+@media only screen and (min-width: 1400px) {
+	body {
+		width: 100%;
+	}
+}
+
+@media only screen and (max-width: 800px) {
+	#main-heading {
+		font-size: 24px;
+	}
+	.nav-btn {
+		font-size: 0.7rem;
+		padding: 6px 10px;
+	}
+	.video_frame {
+		width: 100%;
+		right: 0%;
+		aspect-ratio: 16/10;
+		object-fit: cover;
+	}
+	.video_frame h2 {
+		font-size: 18px;
+	}
+	.entery {
+		width: 90%;
+	}
+	input {
+		width: 65%;
+	}
+	.img-box {
+		flex-direction: column;
+		gap: 10px;
+	}
+	.img-tag {
+		width: 150px;
+		height: 150px;
+	}
+	.img-p {
+		width: 15rem;
+		height: 130px;
+	}
+}
